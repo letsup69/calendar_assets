@@ -1,0 +1,1667 @@
+[
+ {
+  "onglet": "stories",
+  "w": 1280,
+  "h": 800,
+  "k": 0,
+  "titre": "Nouvelle collection",
+  "tete": "À valider · 1 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 2,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "stories",
+  "w": 1280,
+  "h": 800,
+  "k": 1,
+  "titre": "Story du matin",
+  "tete": "À valider · 2 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "stories",
+  "w": 1280,
+  "h": 800,
+  "k": 2,
+  "titre": "Jeu concours",
+  "tete": "À valider · 3 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": null,
+  "imgNat": null,
+  "nslides": 0,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "stories",
+  "w": 1280,
+  "h": 800,
+  "k": 3,
+  "titre": "Les trois temps du défilé",
+  "tete": "À valider · 4 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "stories",
+  "w": 1280,
+  "h": 800,
+  "k": 4,
+  "titre": "Story vidéo du salon",
+  "tete": "À valider · 5 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   180,
+   320
+  ],
+  "tag": "VIDEO",
+  "nslides": 0,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "stories",
+  "w": 1280,
+  "h": 800,
+  "k": 5,
+  "titre": "Story du défilé",
+  "tete": "À valider · 6 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 505
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 580
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "stories",
+  "w": 1440,
+  "h": 900,
+  "k": 0,
+  "titre": "Nouvelle collection",
+  "tete": "À valider · 1 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 2,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "stories",
+  "w": 1440,
+  "h": 900,
+  "k": 1,
+  "titre": "Story du matin",
+  "tete": "À valider · 2 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "stories",
+  "w": 1440,
+  "h": 900,
+  "k": 2,
+  "titre": "Jeu concours",
+  "tete": "À valider · 3 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": null,
+  "imgNat": null,
+  "nslides": 0,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "stories",
+  "w": 1440,
+  "h": 900,
+  "k": 3,
+  "titre": "Les trois temps du défilé",
+  "tete": "À valider · 4 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "stories",
+  "w": 1440,
+  "h": 900,
+  "k": 4,
+  "titre": "Story vidéo du salon",
+  "tete": "À valider · 5 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   180,
+   320
+  ],
+  "tag": "VIDEO",
+  "nslides": 0,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "stories",
+  "w": 1440,
+  "h": 900,
+  "k": 5,
+  "titre": "Story du défilé",
+  "tete": "À valider · 6 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 605
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 935
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 680
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "stories",
+  "w": 390,
+  "h": 844,
+  "k": 0,
+  "titre": "Nouvelle collection",
+  "tete": "À valider · 1 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 552
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 633
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 2,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "stories",
+  "w": 390,
+  "h": 844,
+  "k": 1,
+  "titre": "Story du matin",
+  "tete": "À valider · 2 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 552
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 633
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "stories",
+  "w": 390,
+  "h": 844,
+  "k": 2,
+  "titre": "Jeu concours",
+  "tete": "À valider · 3 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 552
+  },
+  "img": null,
+  "imgNat": null,
+  "nslides": 0,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "stories",
+  "w": 390,
+  "h": 844,
+  "k": 3,
+  "titre": "Les trois temps du défilé",
+  "tete": "À valider · 4 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 552
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 633
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "stories",
+  "w": 390,
+  "h": 844,
+  "k": 4,
+  "titre": "Story vidéo du salon",
+  "tete": "À valider · 5 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 552
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 633
+  },
+  "imgNat": [
+   180,
+   320
+  ],
+  "tag": "VIDEO",
+  "nslides": 0,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "stories",
+  "w": 390,
+  "h": 844,
+  "k": 5,
+  "titre": "Story du défilé",
+  "tete": "À valider · 6 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 529
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 633
+  },
+  "imgNat": [
+   360,
+   640
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 604
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1280,
+  "h": 800,
+  "k": 0,
+  "titre": "Nouvelle collection",
+  "tete": "À valider · 1 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 498
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1280,
+  "h": 800,
+  "k": 1,
+  "titre": "Portrait de Clara",
+  "tete": "À valider · 2 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 505
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 580
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1280,
+  "h": 800,
+  "k": 2,
+  "titre": "Vitrine de Noël",
+  "tete": "À valider · 3 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1280,
+  "h": 800,
+  "k": 3,
+  "titre": "Making-of en vidéo",
+  "tete": "À valider · 4 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 526
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   180,
+   320
+  ],
+  "tag": "VIDEO",
+  "nslides": 0,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1280,
+  "h": 800,
+  "k": 4,
+  "titre": "Reel de la collection",
+  "tete": "À valider · 5 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 498
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 498
+  },
+  "imgNat": [
+   null,
+   null
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1280,
+  "h": 800,
+  "k": 5,
+  "titre": "Atelier broderie",
+  "tete": "À valider · 6 sur 6",
+  "vw": 1280,
+  "vh": 800,
+  "visuel": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 498
+  },
+  "img": {
+   "x": 377,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 645,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 376,
+   "y": 726,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 376,
+   "y": 84,
+   "w": 528,
+   "h": 601
+  },
+  "scroll": 800
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1440,
+  "h": 900,
+  "k": 0,
+  "titre": "Nouvelle collection",
+  "tete": "À valider · 1 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 598
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1440,
+  "h": 900,
+  "k": 1,
+  "titre": "Portrait de Clara",
+  "tete": "À valider · 2 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 605
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 680
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1440,
+  "h": 900,
+  "k": 2,
+  "titre": "Vitrine de Noël",
+  "tete": "À valider · 3 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1440,
+  "h": 900,
+  "k": 3,
+  "titre": "Making-of en vidéo",
+  "tete": "À valider · 4 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 626
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   180,
+   320
+  ],
+  "tag": "VIDEO",
+  "nslides": 0,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1440,
+  "h": 900,
+  "k": 4,
+  "titre": "Reel de la collection",
+  "tete": "À valider · 5 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 598
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 598
+  },
+  "imgNat": [
+   null,
+   null
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "calendrier",
+  "w": 1440,
+  "h": 900,
+  "k": 5,
+  "titre": "Atelier broderie",
+  "tete": "À valider · 6 sur 6",
+  "vw": 1440,
+  "vh": 900,
+  "visuel": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 598
+  },
+  "img": {
+   "x": 457,
+   "y": 85,
+   "w": 526,
+   "h": 658
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 725,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "modifier": {
+   "x": 456,
+   "y": 826,
+   "w": 259,
+   "h": 56
+  },
+  "carte": {
+   "x": 456,
+   "y": 84,
+   "w": 528,
+   "h": 701
+  },
+  "scroll": 900
+ },
+ {
+  "onglet": "calendrier",
+  "w": 390,
+  "h": 844,
+  "k": 0,
+  "titre": "Nouvelle collection",
+  "tete": "À valider · 1 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 523
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 523
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "calendrier",
+  "w": 390,
+  "h": 844,
+  "k": 1,
+  "titre": "Portrait de Clara",
+  "tete": "À valider · 2 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 529
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 529
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 604
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "calendrier",
+  "w": 390,
+  "h": 844,
+  "k": 2,
+  "titre": "Vitrine de Noël",
+  "tete": "À valider · 3 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 532
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 532
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 3,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "calendrier",
+  "w": 390,
+  "h": 844,
+  "k": 3,
+  "titre": "Making-of en vidéo",
+  "tete": "À valider · 4 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 532
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 532
+  },
+  "imgNat": [
+   180,
+   320
+  ],
+  "tag": "VIDEO",
+  "nslides": 0,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "calendrier",
+  "w": 390,
+  "h": 844,
+  "k": 4,
+  "titre": "Reel de la collection",
+  "tete": "À valider · 5 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 503
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 503
+  },
+  "imgNat": [
+   null,
+   null
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ },
+ {
+  "onglet": "calendrier",
+  "w": 390,
+  "h": 844,
+  "k": 5,
+  "titre": "Atelier broderie",
+  "tete": "À valider · 6 sur 6",
+  "vw": 390,
+  "vh": 844,
+  "visuel": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 523
+  },
+  "img": {
+   "x": 17,
+   "y": 85,
+   "w": 356,
+   "h": 523
+  },
+  "imgNat": [
+   400,
+   500
+  ],
+  "tag": "IMG",
+  "nslides": 1,
+  "valider": {
+   "x": 200,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "modifier": {
+   "x": 16,
+   "y": 770,
+   "w": 174,
+   "h": 56
+  },
+  "carte": {
+   "x": 16,
+   "y": 84,
+   "w": 358,
+   "h": 627
+  },
+  "scroll": 844
+ }
+]
