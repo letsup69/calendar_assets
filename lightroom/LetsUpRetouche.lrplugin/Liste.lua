@@ -70,18 +70,63 @@ function Liste.depuisCsv(texte)
   local cNom = colonne(entetes, 'sans extension') or colonne(entetes, 'nom du fichier')
   if not cNom then return nil, 'Ce fichier n’est pas le CSV « Photos à retoucher » de Pilotage (colonne « Nom du fichier » introuvable).' end
   local cClient = colonne(entetes, 'client')
-  local demande = { noms = {}, ordre = {}, clients = {} }
+  local cJours = colonne(entetes, 'date du tournage')
+  local demande = { noms = {}, ordre = {}, clients = {}, jours = {} }
   for i = 2, #lignes do
     local brut = lignes[i][cNom]
     local cle = Liste.cle(brut)
-    if cle ~= '' and not demande.noms[cle] then
-      demande.noms[cle] = brut
-      demande.ordre[#demande.ordre + 1] = cle
-      if cClient then demande.clients[cle] = lignes[i][cClient] end
+    if cle ~= '' then
+      if not demande.noms[cle] then
+        demande.noms[cle] = brut
+        demande.ordre[#demande.ordre + 1] = cle
+        if cClient then demande.clients[cle] = lignes[i][cClient] end
+      end
+      -- Les jours de tournage de TOUTES les lignes de ce nom (le même nom chez deux clients : deux tournages).
+      if cJours then
+        for _, periode in ipairs(Liste.periodes(lignes[i][cJours])) do
+          demande.jours[cle] = demande.jours[cle] or {}
+          table.insert(demande.jours[cle], periode)
+        end
+      end
     end
   end
   if #demande.ordre == 0 then return nil, 'Le CSV ne contient aucune photo à retoucher.' end
   return demande
+end
+
+--- Le numéro d'un jour (jours juliens) : sert à comparer deux dates à un jour près. nil si la date n'en est pas une.
+function Liste.numeroDuJour(texte)
+  local a, m, j = tostring(texte or ''):match('^%s*(%d%d%d%d)%-(%d%d)%-(%d%d)')
+  if not a then return nil end
+  a, m, j = tonumber(a), tonumber(m), tonumber(j)
+  if m < 1 or m > 12 or j < 1 or j > 31 then return nil end
+  local x = math.floor((14 - m) / 12)
+  local y = a + 4800 - x
+  local z = m + 12 * x - 3
+  return j + math.floor((153 * z + 2) / 5) + 365 * y + math.floor(y / 4) - math.floor(y / 100) + math.floor(y / 400) - 32045
+end
+
+--- « 2026-12-10 | 2026-12-12/2026-12-13 » → { { du = n, au = n }, … } (numéros de jour). Ce qui n'est pas une date est ignoré.
+function Liste.periodes(texte)
+  local liste = {}
+  for morceau in (tostring(texte or '') .. '|'):gmatch('([^|]*)|') do
+    local debut, fin = morceau:match('^%s*(%d%d%d%d%-%d%d%-%d%d)%s*/%s*(%d%d%d%d%-%d%d%-%d%d)')
+    if not debut then debut = morceau:match('^%s*(%d%d%d%d%-%d%d%-%d%d)') end
+    local du, au = Liste.numeroDuJour(debut), Liste.numeroDuJour(fin or debut)
+    if du and au then liste[#liste + 1] = { du = math.min(du, au), au = math.max(du, au) } end
+  end
+  return liste
+end
+
+--- Ce jour (« AAAA-MM-JJ ») tombe-t-il dans une des périodes, à `marge` jours près (1 par défaut : minuit passé, fuseau de l'appareil) ?
+function Liste.dansLesPeriodes(jour, periodes, marge)
+  local n = Liste.numeroDuJour(jour)
+  if not n then return false end
+  marge = marge or 1
+  for _, p in ipairs(periodes or {}) do
+    if n >= p.du - marge and n <= p.au + marge then return true end
+  end
+  return false
 end
 
 --- Des paquets de noms pour la recherche (Lightroom cherche « l'un de ces mots ») : pas plus de `taille` noms par paquet.

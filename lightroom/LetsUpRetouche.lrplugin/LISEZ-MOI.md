@@ -13,7 +13,10 @@ Il ne modifie aucune photo, n'écrit rien dans le catalogue et n'utilise pas Int
 
 1. Dans Pilotage : page du client › Médias › « Photos à retoucher » › **Exporter CSV**.
 2. Dans Lightroom Classic : **Fichier › Modules externes - Extras › Sélectionner les photos à retoucher (CSV de Pilotage)…** (le même geste est aussi dans le menu Bibliothèque › Modules externes - Extras).
-3. Choisis le CSV. Le module affiche « Toutes les photos » et sélectionne celles du CSV.
+3. Choisis le CSV, puis dis où chercher :
+   - **Dans les photos affichées** : clique d'abord sur le dossier du tournage (ou une collection) dans la Bibliothèque. C'est le plus sûr.
+   - **Dans tout le catalogue** : pour un CSV de plusieurs clients.
+   Le module sélectionne les photos du CSV.
 4. Appuie sur **B** : elles vont dans la Collection rapide.
 5. Retouche, exporte en JPEG **sans renommer**, puis glisse le dossier dans « Déposer les retouchées » de Pilotage.
 
@@ -25,3 +28,9 @@ Le message de fin dit combien de photos ont été retrouvées et lesquelles manq
 - S'il n'y est pas : clique **Ajouter** et choisis le dossier `LetsUpRetouche.lrplugin` lui-même (pas le zip, pas le dossier qui le contient).
 - S'il y est avec un point rouge ou gris : clique dessus, puis **Activer**. Un message d'erreur s'affiche à droite s'il n'a pas pu démarrer.
 - Ce module marche dans **Lightroom Classic** seulement (pas dans « Lightroom », la version cloud, qui n'a pas de modules externes).
+
+## Plusieurs photos du même nom
+
+Un boîtier remis à zéro refait `DSC_0001` : le catalogue peut avoir plusieurs photos du même nom. Le module ne garde que celle prise **le jour du tournage** (colonne « Date du tournage » du CSV, à un jour près). S'il ne peut pas trancher (deux boîtiers le même jour, ou un vieux CSV sans cette colonne), il les sélectionne toutes et te donne leurs noms dans le message de fin.
+
+Pour mettre à jour le module : remplace le dossier `LetsUpRetouche.lrplugin` par le nouveau, au même endroit, puis dans le Gestionnaire de modules externes clique sur « Charger de nouveau le module ext. ».
