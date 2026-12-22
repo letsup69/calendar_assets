@@ -31,6 +31,11 @@ Le message de fin dit combien de photos ont été retrouvées et lesquelles manq
 
 ## Plusieurs photos du même nom
 
-Un boîtier remis à zéro refait `DSC_0001` : le catalogue peut avoir plusieurs photos du même nom. Le module ne garde que celle prise **le jour du tournage** (colonne « Date du tournage » du CSV, à un jour près). S'il ne peut pas trancher (deux boîtiers le même jour, ou un vieux CSV sans cette colonne), il les sélectionne toutes et te donne leurs noms dans le message de fin.
+Un boîtier remis à zéro refait `DSC_0001` : le catalogue peut avoir plusieurs photos du même nom, de tournages différents. Le module ne garde que celles prises **le jour du tournage** (colonne « Date du tournage » du CSV, à un jour près).
+
+- Aucune photo de ce nom n'a été prise ce jour-là : il n'en sélectionne aucune et te le dit (le plus souvent, le tournage n'est pas encore importé dans ce catalogue). Il te propose quand même « Les sélectionner quand même ».
+- Deux boîtiers ont fait le même nom le même jour, ou le CSV n'a pas la colonne (vieux CSV, photo déposée à la main sans tournage) : il les sélectionne toutes et te donne leurs noms.
+
+Le message de fin se termine par la version du module et dit si le CSV avait bien la date du tournage.
 
 Pour mettre à jour le module : remplace le dossier `LetsUpRetouche.lrplugin` par le nouveau, au même endroit, puis dans le Gestionnaire de modules externes clique sur « Charger de nouveau le module ext. ».

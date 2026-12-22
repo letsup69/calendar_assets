@@ -16,5 +16,5 @@ return {
   LrExportMenuItems = {
     { title = 'Sélectionner les photos à retoucher (CSV de Pilotage)…', file = 'Selectionner.lua' },
   },
-  VERSION = { major = 1, minor = 1, revision = 0 },
+  VERSION = { major = 1, minor = 2, revision = 0 },
 }

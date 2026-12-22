@@ -87,16 +87,17 @@ local function nombreDOriginaux(photos, infos)
   return n
 end
 
---[[ Plusieurs photos du même nom : on garde celles prises un jour du tournage (à un jour près).
-     Rend { departages = n, doubles = { noms encore en plusieurs exemplaires } } et réduit `trouvees` en place. ]]
+--[[ Le nom ne suffit pas : un boîtier remis à zéro refait DSC_0001, et le catalogue peut avoir la photo d'un AUTRE tournage sous le même nom.
+     Quand le CSV donne le jour du tournage, on ne garde que les photos prises ce jour-là (à un jour près), même s'il n'y en a qu'une du nom.
+       - une du bon jour (ou plusieurs)          → gardées ;
+       - aucune du bon jour                      → mises de côté dans `autreDate` (le tournage n'est sans doute pas dans ce catalogue) ;
+       - pas de jour dans le CSV, ou pas de date de prise de vue dans Lightroom → gardées telles quelles.
+     Rend { departages, doubles = { noms encore en plusieurs exemplaires }, autreDate = { cle → photos }, nomsAutreDate = { noms } } et réduit `trouvees` en place. ]]
 local function departager(catalog, demande, trouvees)
-  local bilan = { departages = 0, doubles = {} }
+  local bilan = { departages = 0, doubles = {}, autreDate = {}, nomsAutreDate = {} }
   local aRegarder = {}
   for _, cle in ipairs(demande.ordre) do
-    local liste = trouvees[cle]
-    if liste and #liste > 1 then
-      for _, photo in ipairs(liste) do aRegarder[#aRegarder + 1] = photo end
-    end
+    for _, photo in ipairs(trouvees[cle] or {}) do aRegarder[#aRegarder + 1] = photo end
   end
   if #aRegarder == 0 then return bilan end
 
@@ -105,23 +106,35 @@ local function departager(catalog, demande, trouvees)
 
   for _, cle in ipairs(demande.ordre) do
     local liste = trouvees[cle]
-    if liste and #liste > 1 and nombreDOriginaux(liste, infos) > 1 then
+    if liste and #liste > 0 then
       local periodes = demande.jours[cle]
-      local gardees = {}
+      local plusieurs = nombreDOriginaux(liste, infos) > 1
       if periodes and #periodes > 0 and infos then
+        local bonJour, sansDate = {}, {}
         for _, photo in ipairs(liste) do
           local jour = jourDePrise(infos, photo)
-          if jour and Liste.dansLesPeriodes(jour, periodes, 1) then gardees[#gardees + 1] = photo end
+          if not jour then
+            sansDate[#sansDate + 1] = photo
+          elseif Liste.dansLesPeriodes(jour, periodes, 1) then
+            bonJour[#bonJour + 1] = photo
+          end
         end
-      end
-      if #gardees > 0 then
-        trouvees[cle] = gardees
-        if nombreDOriginaux(gardees, infos) > 1 then
-          bilan.doubles[#bilan.doubles + 1] = demande.noms[cle]
+        if #bonJour > 0 then
+          trouvees[cle] = bonJour
+          if nombreDOriginaux(bonJour, infos) > 1 then
+            bilan.doubles[#bilan.doubles + 1] = demande.noms[cle]
+          elseif plusieurs then
+            bilan.departages = bilan.departages + 1
+          end
+        elseif #sansDate > 0 then
+          trouvees[cle] = sansDate -- Lightroom ne connaît pas leur date : on ne peut pas dire que ce ne sont pas elles
+          if nombreDOriginaux(sansDate, infos) > 1 then bilan.doubles[#bilan.doubles + 1] = demande.noms[cle] end
         else
-          bilan.departages = bilan.departages + 1
+          bilan.autreDate[cle] = liste
+          bilan.nomsAutreDate[#bilan.nomsAutreDate + 1] = demande.noms[cle]
+          trouvees[cle] = nil
         end
-      else
+      elseif plusieurs then
         bilan.doubles[#bilan.doubles + 1] = demande.noms[cle] -- pas de date pour trancher : on les garde toutes, et on le dit
       end
     end
@@ -187,8 +200,23 @@ local function selectionner()
     end
 
     local bilan = departager(catalog, demande, trouvees)
-    local restantes = manquantes(demande, trouvees)
     progres:done()
+
+    -- Des photos du bon NOM mais d'un autre JOUR : par défaut on ne les prend pas (ce sont presque toujours celles d'un autre tournage).
+    local prisesQuandMeme = false
+    if #bilan.nomsAutreDate > 0 then
+      local n = #bilan.nomsAutreDate
+      local choix = LrDialogs.confirm(n .. ' photo' .. (n > 1 and 's ont' or ' a') .. ' le bon nom, mais pas la bonne date',
+        'Le catalogue a bien des photos nommées ' .. quelques(bilan.nomsAutreDate, 8) .. ', mais aucune n’a été prise le jour du tournage.'
+        .. '\n\nLe plus souvent, le tournage n’est pas encore importé dans ce catalogue : ce sont les photos d’un autre tournage, faites avec le même numéro.',
+        'Ne pas les sélectionner', 'Annuler', 'Les sélectionner quand même')
+      if choix == 'cancel' then return end
+      if choix == 'other' then
+        prisesQuandMeme = true
+        for cle, liste in pairs(bilan.autreDate) do trouvees[cle] = liste end
+      end
+    end
+    local restantes = manquantes(demande, trouvees)
 
     local photos = {}
     for _, cle in ipairs(demande.ordre) do
@@ -199,7 +227,8 @@ local function selectionner()
     if #photos == 0 then
       LrDialogs.message('Aucune photo trouvée',
         'Aucune des ' .. #demande.ordre .. ' photos du CSV n’est ' .. (partout and 'dans ce catalogue' or 'dans les photos affichées')
-        .. '. Vérifie que le bon catalogue est ouvert et que le tournage y est importé.', 'warning')
+        .. (#bilan.nomsAutreDate > 0 and (' à la date du tournage (' .. #bilan.nomsAutreDate .. ' existe' .. (#bilan.nomsAutreDate > 1 and 'nt' or '') .. ' sous le même nom, à une autre date)') or '')
+        .. '. Vérifie que le bon catalogue est ouvert et que le tournage y est importé.\n\nModule 1.2.', 'warning')
       return
     end
 
@@ -218,10 +247,17 @@ local function selectionner()
     end
     detail = detail .. '\n\nAppuie sur B pour les mettre dans la Collection rapide.'
       .. '\nSi la sélection ne se voit pas, désactive le filtre de la bibliothèque (Cmd + L).'
+    if prisesQuandMeme then
+      detail = detail .. '\n\nPrises malgré leur date (à vérifier une à une) : ' .. quelques(bilan.nomsAutreDate, 15) .. '.'
+    end
     if #restantes > 0 then
       detail = detail .. '\n\nIntrouvable' .. (#restantes > 1 and 's' or '') .. (partout and ' dans ce catalogue : ' or ' dans les photos affichées : ') .. quelques(restantes, 15) .. '.'
+      if #bilan.nomsAutreDate > 0 and not prisesQuandMeme then
+        detail = detail .. '\nDont ' .. #bilan.nomsAutreDate .. ' présente' .. (#bilan.nomsAutreDate > 1 and 's' or '') .. ' sous le même nom mais à une autre date (non sélectionnée' .. (#bilan.nomsAutreDate > 1 and 's' or '') .. ').'
+      end
     end
-    LrDialogs.message('Photos à retoucher sélectionnées', detail, (#restantes > 0 or #bilan.doubles > 0) and 'warning' or 'info')
+    detail = detail .. '\n\nModule 1.2 · ' .. (demande.avecJours and 'CSV avec la date du tournage' or 'CSV SANS la date du tournage : réexporte-le depuis Pilotage pour départager les photos de même nom') .. '.'
+    LrDialogs.message('Photos à retoucher sélectionnées', detail, (#restantes > 0 or #bilan.doubles > 0 or prisesQuandMeme) and 'warning' or 'info')
   end)
 end
 

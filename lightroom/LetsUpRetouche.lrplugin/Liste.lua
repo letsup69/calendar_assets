@@ -71,7 +71,7 @@ function Liste.depuisCsv(texte)
   if not cNom then return nil, 'Ce fichier n’est pas le CSV « Photos à retoucher » de Pilotage (colonne « Nom du fichier » introuvable).' end
   local cClient = colonne(entetes, 'client')
   local cJours = colonne(entetes, 'date du tournage')
-  local demande = { noms = {}, ordre = {}, clients = {}, jours = {} }
+  local demande = { noms = {}, ordre = {}, clients = {}, jours = {}, avecJours = cJours ~= nil }
   for i = 2, #lignes do
     local brut = lignes[i][cNom]
     local cle = Liste.cle(brut)
