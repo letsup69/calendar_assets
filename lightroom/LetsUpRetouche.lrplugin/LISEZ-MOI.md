@@ -5,7 +5,7 @@ Il ne modifie aucune photo, n'écrit rien dans le catalogue et n'utilise pas Int
 
 ## Installer (une seule fois)
 
-1. Dézippe `LetsUpRetouche.lrplugin.zip` : tu obtiens un dossier `LetsUpRetouche.lrplugin`. Range-le où tu veux (par exemple dans Documents), et ne le déplace plus.
+1. Dézippe `LetsUp-Retouche-Lightroom.zip` : tu obtiens directement le dossier `LetsUpRetouche.lrplugin`. Range-le où tu veux (par exemple dans Documents), et ne le déplace plus.
 2. Dans Lightroom Classic : **Fichier › Gestionnaire de modules externes…**
 3. Clique **Ajouter**, choisis le dossier `LetsUpRetouche.lrplugin`, puis **Terminé**.
 
