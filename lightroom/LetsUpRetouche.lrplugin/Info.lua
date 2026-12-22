@@ -7,8 +7,14 @@ return {
   LrSdkMinimumVersion = 5.0,
   LrToolkitIdentifier = 'fr.lets-up.retouche',
   LrPluginName = "Let's Up – Photos à retoucher",
+  -- Le même geste dans les deux menus, pour qu'on le trouve où qu'on cherche :
+  --   Bibliothèque › Modules externes - Extras   (visible dans le module Bibliothèque)
+  --   Fichier › Modules externes - Extras        (visible partout)
   LrLibraryMenuItems = {
     { title = 'Sélectionner les photos à retoucher (CSV de Pilotage)…', file = 'Selectionner.lua' },
   },
-  VERSION = { major = 1, minor = 0, revision = 0 },
+  LrExportMenuItems = {
+    { title = 'Sélectionner les photos à retoucher (CSV de Pilotage)…', file = 'Selectionner.lua' },
+  },
+  VERSION = { major = 1, minor = 0, revision = 1 },
 }
